@@ -1,6 +1,6 @@
 [tools]
 node = "26.15.0"
-"npm:renovate" = { version = "44.227.4", allow_builds = ["re2"], trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
+"npm:renovate" = { version = "45.23.2", allow_builds = ["re2"], trust_policy_excludes = ["@yarnpkg/libzip@3.2.2"] }
 
 [tasks."check:renovate"]
 description = "Validate Renovate configuration"
